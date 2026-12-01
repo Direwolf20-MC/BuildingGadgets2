@@ -15,27 +15,24 @@ import java.util.ArrayList;
 
 import static com.direwolf20.buildinggadgets2.util.BuildingUtils.*;
 
-// Curios 15.0 keeps the legacy IItemHandlerModifiable on getStacks(), so we read the
-// per-slot ItemStack the old way and look up its capability via
-//   itemInSlot.getCapability(cap, ItemAccess.forStack(itemInSlot))
-// This preserves ItemStack identity for providers that cache their handler by stack
-// (e.g. Sophisticated Backpacks' StorageWrapperRepository — otherwise the menu goes
-// stale), AND supplies a non-null ItemAccess for providers that use NeoForge's
-// ItemAccessItemHandler / ItemAccessEnergyHandler. Going through
-// ItemAccess.forStack(stack).getCapability(cap) instead loses identity because the
-// default ItemAccess.getCapability passes getResource().toStack() — a fresh copy — to
-// the provider factory.
-//
-// We still round-trip through stackHandler.getStacks().setStackInSlot(j, itemInSlot)
-// after a successful mutation: in-place component writes don't trigger Curios'
-// previous-vs-current diff (in CuriosCommonEvents.tick); the round-trip pokes the
-// IDynamicStackHandler so its onContentsChanged fires and the next tick's diff sends
-// SPacketSyncStack to the client.
+/// Helpers for pulling from and pushing into item/fluid storage held in Curios slots.
+///
+/// Capabilities are looked up with `itemInSlot.getCapability(cap, ItemAccess.forStack(itemInSlot))`
+/// rather than `ItemAccess.forStack(stack).getCapability(cap)`. The latter hands the provider a copy
+/// of the stack, which breaks mods that cache their handler per stack instance (Sophisticated
+/// Backpacks is the main one, its menu goes stale).
+///
+/// After changing something we call `setStackInSlot` with the same stack. Curios doesn't notice
+/// in-place component changes, so without this the client never gets the update.
+///
+/// Note: a `return` inside `getCurios().forEach` only moves on to the next slot type, it doesn't
+/// leave the method. Each lambda checks up front whether there's anything left to do.
 public class CuriosMethods {
 
     public static void removeFluidStacksFromInventory(Player player, FluidStack fluidStack, boolean simulate) {
         var curios = CuriosApi.getCuriosInventory(player);
         curios.ifPresent(handler -> handler.getCurios().forEach((id, stackHandler) -> {
+            if (fluidStack.isEmpty()) return;
             for (int j = 0; j < stackHandler.getSlots(); j++) {
                 ItemStack itemInSlot = stackHandler.getStacks().getStackInSlot(j);
                 if (itemInSlot.isEmpty()) continue;
@@ -58,6 +55,7 @@ public class CuriosMethods {
     public static void removeStacksFromInventory(Player player, ArrayList<ItemStack> testArray, boolean simulate) {
         var curios = CuriosApi.getCuriosInventory(player);
         curios.ifPresent(handler -> handler.getCurios().forEach((id, stackHandler) -> {
+            if (testArray.isEmpty()) return;
             for (int j = 0; j < stackHandler.getSlots(); j++) {
                 ItemStack itemInSlot = stackHandler.getStacks().getStackInSlot(j);
                 if (itemInSlot.isEmpty()) continue;
@@ -95,6 +93,7 @@ public class CuriosMethods {
     public static void giveFluidToPlayer(Player player, FluidStack returnedFluid) {
         var curios = CuriosApi.getCuriosInventory(player);
         curios.ifPresent(handler -> handler.getCurios().forEach((id, stackHandler) -> {
+            if (returnedFluid.isEmpty()) return;
             for (int i = 0; i < stackHandler.getSlots(); i++) {
                 ItemStack itemInSlot = stackHandler.getStacks().getStackInSlot(i);
                 if (itemInSlot.isEmpty()) continue;
@@ -117,6 +116,7 @@ public class CuriosMethods {
     public static void giveItemToPlayer(Player player, ItemStack realReturnedItem) {
         var curiosOpt = CuriosApi.getCuriosInventory(player);
         curiosOpt.ifPresent(handler -> handler.getCurios().forEach((id, stackHandler) -> {
+            if (realReturnedItem.isEmpty()) return;
             for (int i = 0; i < stackHandler.getSlots(); i++) {
                 ItemStack itemInSlot = stackHandler.getStacks().getStackInSlot(i);
                 if (itemInSlot.isEmpty()) continue;
