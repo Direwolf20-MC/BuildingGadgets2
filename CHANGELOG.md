@@ -1,5 +1,10 @@
 # Changelog
 
+## `26.1.2.4`
+
+### Fixed
+* Added better protections around curios integration. Hopefully resolving #253 and https://github.com/FTBTeam/FTB-Modpack-Issues/issues/13979
+
 ## `26.1.2.3`
 
 ### Fixed
