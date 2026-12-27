@@ -1,0 +1,16 @@
+{
+  "name": "Desfazer",
+  "sortnum": 1,
+  "category": "buildinggadgets2:mechanics",
+  "icon": "buildinggadgets2:textures/book/icons/undo.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Desfazer reverte a última tarefa do gadget: remove os últimos blocos construídos ou destroca os últimos blocos trocados.$(br2)Ao destrocar, confira se você ainda tem os itens necessários no inventário!$(br2)Desfazer lembra as últimas 10 ações do gadget."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Desfazer pode ser usado pela tecla de atalho ou pelo menu de configurações do gadget.$(br2)O gadget de cortar e colar não tem a função de desfazer!"
+    }
+  ]
+}

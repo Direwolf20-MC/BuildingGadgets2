@@ -1,0 +1,33 @@
+{
+  "name": "Gadget de Troca",
+  "sortnum": 2,
+  "category": "buildinggadgets2:gadgets",
+  "icon": "buildinggadgets2:gadget_exchanging[buildinggadgets2:forge_energy=500000]",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "O gadget de troca substitui um conjunto de blocos por outro! Só não substitui blocos de ar: para isso, use um $(l:buildinggadgets2:buildinggadget)Gadget de Construção$(/l)! $(br2)Primeiro, confira se o gadget tem energia. $(br2)Depois, use Shift + botão direito em um bloco do mundo para escolher por qual bloco trocar."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Escolha o $(l:buildinggadgets2:modes)Modo de Troca$(/l) segurando a tecla de configurações. Cada modo é explicado neste livro. O padrão é $(l:buildinggadgets2:mode_surface)Superfície$(/l). $(br2)Ao olhar para um bloco, você verá uma imagem fantasma dos blocos que entrarão no lugar dos atuais. Se faltarem itens ou energia, eles ficam avermelhados. Clique com o botão direito para trocar os blocos como mostrado."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Prévia da Troca",
+      "images": [
+        "buildinggadgets2:textures/book/images/ghost_render_exchange.png"
+      ],
+      "border": true,
+      "text": "Uma prévia do que será trocado"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Ao clicar com o botão direito, a troca começa. Os itens saem do seu inventário para o mundo, e os blocos cujo item você não tiver são pulados. $(br2)Os itens dos blocos removidos voltam para você. $(br2)Nota: esta ferramenta aceita o encantamento Toque Suave. Sem ele, a grama vira terra, por exemplo."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Você pode $(l:buildinggadgets2:undo)desfazer$(/l) com o gadget de troca, mas precisa ter os itens necessários.$(br2)Por exemplo, se você trocou grama por tijolos de pedra, precisa ter grama no inventário para desfazer. Não esqueça do Toque Suave, se quiser!"
+    }
+  ]
+}

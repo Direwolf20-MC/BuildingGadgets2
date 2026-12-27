@@ -1,0 +1,21 @@
+{
+  "name": "Construir até Mim",
+  "sortnum": 1,
+  "category": "buildinggadgets2:modes",
+  "icon": "buildinggadgets2:textures/book/mode/build_to_me.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "O modo Construir até Mim faz uma linha de blocos da face do bloco que você olha até o jogador. Ela pode ser horizontal ou vertical, conforme a face.$(br2)O alcance é ignorado neste modo.$(br2)Ativar 'Colocar por Cima' constrói até a cabeça do jogador, em vez dos pés."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Construir até Mim",
+      "images": [
+        "buildinggadgets2:textures/book/images/ghost_render.png"
+      ],
+      "border": true,
+      "text": "Construindo até o jogador"
+    }
+  ]
+}

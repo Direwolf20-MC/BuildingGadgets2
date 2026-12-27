@@ -1,0 +1,35 @@
+{
+  "name": "Uso de Fluidos",
+  "sortnum": 1,
+  "category": "buildinggadgets2:mechanics",
+  "icon": "minecraft:water_bucket",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Os gadgets podem interagir com fluidos! Ative $(l:buildinggadgets2:mech_raytrace_fluids)Rastrear Fluidos$(/l) para escolher um fluido com Shift + botão direito. $(br2)Para colocar fluidos no mundo, você precisa de um balde com o fluido certo. $(br2)Também dá para usar tanques de outros mods (como o Mekanism): os fluidos saem deles e voltam para eles."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Uso de Fluidos",
+      "images": [
+        "buildinggadgets2:textures/book/images/fluidhandling1.png",
+        "buildinggadgets2:textures/book/images/fluidhandling2.png"
+      ],
+      "border": true,
+      "text": "Troque as imagens acima para ver as diferentes opções"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "O gadget de copiar e colar, é claro, também lida com fluidos!$(br2)Ao desfazer ou trocar fluidos, o gadget procura um lugar para guardar o fluido (como um balde ou tanque vazio), mas o destrói se não achar nenhum."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Uso de Fluidos",
+      "images": [
+        "buildinggadgets2:textures/book/images/fluidhandling3.png"
+      ],
+      "border": true,
+      "text": "Copiar e Colar Fluidos"
+    }
+  ]
+}

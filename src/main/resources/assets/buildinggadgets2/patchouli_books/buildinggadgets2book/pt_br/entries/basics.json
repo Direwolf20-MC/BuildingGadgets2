@@ -1,0 +1,16 @@
+{
+  "name": "Noções Básicas",
+  "sortnum": 0,
+  "category": "buildinggadgets2:gadgets",
+  "icon": "buildinggadgets2:template",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Todos os gadgets deste mod precisam de Forge Energy (FE) para a maioria das funções. $(br2)Muitos mods permitem carregar itens com essa energia, mas, se você não tiver nenhum deles, sempre existe o Charging Gadgets! Disponível no repositório de mods mais próximo de você!"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Para abrir o menu de configurações, segure a tecla 'Menu de Configurações' (o padrão é 'g'). $(br2)Cada gadget tem configurações diferentes, então leia o capítulo $(l:buildinggadgets2:mechanics)Mecânicas$(/l) para saber mais!"
+    }
+  ]
+}
