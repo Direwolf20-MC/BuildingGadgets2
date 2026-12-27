@@ -1,0 +1,37 @@
+{
+  "name": "Superfície",
+  "sortnum": 1,
+  "category": "buildinggadgets2:modes",
+  "icon": "buildinggadgets2:textures/book/mode/surface.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "O modo Superfície estende um conjunto de blocos que você está olhando. Veja um exemplo nas imagens à direita.$(br2)Com 'Impreciso', o gadget atinge qualquer bloco; sem ele, só os blocos iguais ao que você olha."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Superfície com Impreciso",
+      "images": [
+        "buildinggadgets2:textures/book/images/surface5.png",
+        "buildinggadgets2:textures/book/images/surface1.png",
+        "buildinggadgets2:textures/book/images/surface2.png"
+      ],
+      "border": true,
+      "text": "Troque as imagens acima para ver as diferentes opções"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Este modo também existe no gadget de troca, e 'Impreciso' funciona do mesmo jeito. $(br2)Além disso, 'Área Conectada' troca só os blocos conectados aos que você está olhando. Veja a explicação nas imagens à direita."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Superfície Conectada",
+      "images": [
+        "buildinggadgets2:textures/book/images/surface3.png",
+        "buildinggadgets2:textures/book/images/surface4.png"
+      ],
+      "border": true,
+      "text": "Troque as imagens acima para ver as diferentes opções"
+    }
+  ]
+}

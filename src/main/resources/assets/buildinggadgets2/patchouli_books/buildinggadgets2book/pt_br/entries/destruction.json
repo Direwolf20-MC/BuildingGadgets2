@@ -1,0 +1,26 @@
+{
+  "name": "Gadget de Destruição",
+  "sortnum": 5,
+  "category": "buildinggadgets2:gadgets",
+  "icon": "buildinggadgets2:gadget_destruction[buildinggadgets2:forge_energy=2000000]",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "O gadget de destruição facilita muito limpar uma área grande. Os blocos removidos são $(bold)destruídos!$(clear)$(br2)Primeiro, abra o menu de configurações e ajuste a área. Ela é relativa ao bloco (e à face do bloco) para o qual você olha.$(br2)Se você olhar para a face de cima de um bloco, 'Cima' será relativo à tela do jogador."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Gadget de Destruição",
+      "images": [
+        "buildinggadgets2:textures/book/images/destruction1.png",
+        "buildinggadgets2:textures/book/images/destruction2.png"
+      ],
+      "border": true,
+      "text": "Destruindo uma área. Clique na seta para ver outras imagens!"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Quando as configurações estiverem do seu agrado, clique com o botão direito em um bloco para destruir todos os blocos destacados. Eles somem do mundo. $(br2)Você pode desfazer essa ação se errar. Isso não gasta itens do inventário, pois o gadget só devolve ao mundo os blocos destruídos."
+    }
+  ]
+}

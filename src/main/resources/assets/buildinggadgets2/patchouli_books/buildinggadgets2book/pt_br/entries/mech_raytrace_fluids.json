@@ -1,0 +1,21 @@
+{
+  "name": "Rastrear Fluidos",
+  "sortnum": 1,
+  "category": "buildinggadgets2:mechanics",
+  "icon": "buildinggadgets2:textures/book/icons/raytrace_fluid.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Rastrear Fluidos permite que os gadgets interajam com fluidos. Ativado, o de troca substitui fluidos e o de construção constrói sobre eles. $(br2)Desativado, esses gadgets ignoram os fluidos e constroem nos blocos atrás deles.$(br2)Veja o capítulo $(l:buildinggadgets2:mech_fluid_handling)Uso de Fluidos$(/l) para saber mais."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Rastrear Fluidos",
+      "images": [
+        "buildinggadgets2:textures/book/images/raytracefluids.png"
+      ],
+      "border": true,
+      "text": "Afetando Fluidos!"
+    }
+  ]
+}

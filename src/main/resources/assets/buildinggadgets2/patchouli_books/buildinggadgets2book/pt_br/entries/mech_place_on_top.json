@@ -1,0 +1,22 @@
+{
+  "name": "Colocar por Cima",
+  "sortnum": 1,
+  "category": "buildinggadgets2:mechanics",
+  "icon": "buildinggadgets2:textures/book/icons/place_on_top.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Colocar por cima funciona de um jeito um pouco diferente em cada modo e, em alguns, não tem efeito nenhum.$(br2)Em geral, em vez de colocar em volta de um bloco, coloca em cima dele. Experimente e veja o que muda na prévia!$(br2)Veja um exemplo nas duas imagens à direita."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Colocar por Cima",
+      "images": [
+        "buildinggadgets2:textures/book/images/placeontop1.png",
+        "buildinggadgets2:textures/book/images/placeontop2.png"
+      ],
+      "border": true,
+      "text": "Troque as imagens acima para ver as diferentes opções"
+    }
+  ]
+}
