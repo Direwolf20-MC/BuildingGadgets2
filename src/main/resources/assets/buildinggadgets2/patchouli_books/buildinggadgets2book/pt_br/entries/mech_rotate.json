@@ -1,0 +1,23 @@
+{
+  "name": "Girar",
+  "sortnum": 1,
+  "category": "buildinggadgets2:mechanics",
+  "icon": "buildinggadgets2:textures/book/icons/rotate.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Girar permite rodar o que foi copiado ou cortado em torno do ponto inicial.$(br2)Experimente e observe a prévia para entender melhor, ou passe pelas imagens à direita."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Girar",
+      "images": [
+        "buildinggadgets2:textures/book/images/rotate1.png",
+        "buildinggadgets2:textures/book/images/rotate2.png",
+        "buildinggadgets2:textures/book/images/rotate3.png"
+      ],
+      "border": true,
+      "text": "Girando uma casa!"
+    }
+  ]
+}

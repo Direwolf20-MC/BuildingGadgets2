@@ -1,0 +1,22 @@
+{
+  "name": "Escadas",
+  "sortnum": 1,
+  "category": "buildinggadgets2:modes",
+  "icon": "buildinggadgets2:textures/book/mode/stairs.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Escadas constrói para cima, se afastando de você ou vindo na sua direção, conforme você esteja acima ou abaixo do bloco que olha.$(br2)Sinceramente, é bem confuso e merecia ser refeito."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Escadas",
+      "images": [
+        "buildinggadgets2:textures/book/images/stairs1.png",
+        "buildinggadgets2:textures/book/images/stairs2.png"
+      ],
+      "border": true,
+      "text": "Troque as imagens acima para ver as diferentes opções"
+    }
+  ]
+}

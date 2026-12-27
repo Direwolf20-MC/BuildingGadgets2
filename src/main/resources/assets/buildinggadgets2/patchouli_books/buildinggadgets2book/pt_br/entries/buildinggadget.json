@@ -1,0 +1,29 @@
+{
+  "name": "Gadget de Construção",
+  "sortnum": 1,
+  "category": "buildinggadgets2:gadgets",
+  "icon": "buildinggadgets2:gadget_building[buildinggadgets2:forge_energy=500000]",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "O gadget de construção facilita muito colocar vários blocos de uma só vez! $(br2)Primeiro, confira se o gadget tem energia. $(br2)Depois, use Shift + botão direito em um bloco do mundo para escolher com qual bloco construir."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Escolha o $(l:buildinggadgets2:modes)Modo de Construção$(/l) segurando a tecla de configurações. Cada modo é explicado neste livro. O padrão é $(l:buildinggadgets2:mode_build_to_me)Construir até Mim$(/l). $(br2)Ao olhar para um bloco, você verá uma imagem fantasma dos blocos que serão colocados. Se faltarem itens ou energia, eles ficam avermelhados. Clique com o botão direito para colocar os blocos como mostrado."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Prévia da Construção",
+      "images": [
+        "buildinggadgets2:textures/book/images/ghost_render.png"
+      ],
+      "border": true,
+      "text": "Uma prévia do que será construído"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Ao clicar com o botão direito, a construção começa. Os itens saem do seu inventário para o mundo, e os blocos cujo item você não tiver são pulados. $(br2)Não esqueça que você pode $(l:buildinggadgets2:undo)desfazer$(/l) se errar!"
+    }
+  ]
+}

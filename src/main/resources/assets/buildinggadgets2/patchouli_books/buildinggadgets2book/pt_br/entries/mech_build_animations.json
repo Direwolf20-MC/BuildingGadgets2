@@ -1,0 +1,12 @@
+{
+  "name": "Animações de Construção",
+  "sortnum": 1,
+  "category": "buildinggadgets2:mechanics",
+  "icon": "buildinggadgets2:textures/book/icons/raytrace_fluid.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Cada gadget pode ter uma animação de construção. A padrão é 'Expandir'. Experimente todas e veja de qual você gosta mais!$(br2)Mudar a animação NÃO altera o funcionamento dos gadgets, só a aparência da construção dos blocos."
+    }
+  ]
+}

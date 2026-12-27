@@ -1,0 +1,34 @@
+{
+  "name": "Vincular Inventário",
+  "sortnum": 1,
+  "category": "buildinggadgets2:mechanics",
+  "icon": "buildinggadgets2:textures/book/icons/bind_inventory.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Vincular um inventário permite retirar e inserir itens nele. Primeiro, ative 'Vincular Inventário' no menu de configurações do gadget. Depois, use Shift + botão direito em um baú ou outro inventário. $(br2)Uma caixa azul em volta dele mostra que deu certo. Use Shift + botão direito em um bloco que não seja inventário (como grama) para desvincular."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Vincular Inventário",
+      "images": [
+        "buildinggadgets2:textures/book/images/bindinv.png"
+      ],
+      "border": true,
+      "text": "Vinculando a um Baú!"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Você também pode vincular a um sistema do Applied Energistics 2, conectando-se ao ponto de acesso sem fio dele. $(br2)O gadget terá alcance ilimitado, então não se preocupe com melhorias de alcance!"
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Vincular Inventário",
+      "images": [
+        "buildinggadgets2:textures/book/images/bindinv_ae.png"
+      ],
+      "border": true,
+      "text": "Vinculando ao AE2!"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Âncora",
+  "sortnum": 1,
+  "category": "buildinggadgets2:mechanics",
+  "icon": "buildinggadgets2:textures/book/icons/anchor.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A âncora 'trava' o bloco para o qual você está olhando, para você andar e olhar em volta à vontade. Há uma tecla de atalho para isso, ou use o menu de configurações. $(br2)Com a âncora, clique com o botão direito quando quiser para construir.$(br2)Nota: mudar o alcance pode só ter efeito depois de remover e refazer a âncora."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Âncora",
+      "images": [
+        "buildinggadgets2:textures/book/images/anchor1.png"
+      ],
+      "border": true,
+      "text": "Ancore a sua prévia!"
+    }
+  ]
+}

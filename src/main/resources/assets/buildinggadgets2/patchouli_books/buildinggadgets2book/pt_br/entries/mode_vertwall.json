@@ -1,0 +1,23 @@
+{
+  "name": "Parede Vertical",
+  "sortnum": 1,
+  "category": "buildinggadgets2:modes",
+  "icon": "buildinggadgets2:textures/book/mode/vertical_wall.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Parede Vertical constrói uma parede para cima ou para baixo a partir do topo ou da base do bloco que você olha. $(br2)Se você olhar para a lateral de um bloco, constrói em volta dele."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Parede Vertical",
+      "images": [
+        "buildinggadgets2:textures/book/images/vertwall2.png",
+        "buildinggadgets2:textures/book/images/vertwall4.png",
+        "buildinggadgets2:textures/book/images/vertwall3.png"
+      ],
+      "border": true,
+      "text": "Troque as imagens acima para ver as diferentes opções"
+    }
+  ]
+}

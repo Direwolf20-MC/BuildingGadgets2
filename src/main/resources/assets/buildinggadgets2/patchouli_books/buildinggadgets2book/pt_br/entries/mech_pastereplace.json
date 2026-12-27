@@ -1,0 +1,16 @@
+{
+  "name": "Substituir ao Colar",
+  "sortnum": 1,
+  "category": "buildinggadgets2:mechanics",
+  "icon": "buildinggadgets2:textures/book/icons/paste_replace.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Substituir ao colar só existe nos gadgets de Cortar e Colar e de Copiar e Colar. $(br2)Desativado, o gadget não substitui nenhum bloco do mundo, exceto os que normalmente podem ser sobrepostos, como água e grama alta. Isso é perigoso com o gadget de cortar e colar, pois blocos podem ser 'perdidos'."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Ativado, o gadget substitui qualquer bloco do mundo pelo bloco da colagem, inclusive por ar! É ótimo para construir uma casa dentro de uma montanha.$(br2)Nota: os blocos substituídos assim são $(bold)DESTRUÍDOS$(clear) e não soltam nem devolvem itens."
+    }
+  ]
+}
