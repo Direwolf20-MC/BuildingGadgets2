@@ -1,0 +1,23 @@
+{
+  "name": "Coluna Vertical",
+  "sortnum": 1,
+  "category": "buildinggadgets2:modes",
+  "icon": "buildinggadgets2:textures/book/mode/vertical_column.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "O modo Coluna Vertical existe nos gadgets de construção e de troca.$(br2)Ele constrói para cima ou para baixo se você olhar para o topo ou a base de um bloco, ou para os dois lados se você olhar para a lateral."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Coluna Vertical",
+      "images": [
+        "buildinggadgets2:textures/book/images/vertcolumn1.png",
+        "buildinggadgets2:textures/book/images/vertcolumn3.png",
+        "buildinggadgets2:textures/book/images/vertcolumn2.png"
+      ],
+      "border": true,
+      "text": "Troque as imagens acima para ver as diferentes opções"
+    }
+  ]
+}

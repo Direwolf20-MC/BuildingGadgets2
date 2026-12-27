@@ -1,0 +1,34 @@
+{
+  "name": "Noções Básicas",
+  "sortnum": 0,
+  "category": "buildinggadgets2:modes",
+  "icon": "buildinggadgets2:template",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Os gadgets de construção e de troca têm a configuração 'Alcance', que define a quantidade de blocos afetados. Cada modo a usa de um jeito um pouco diferente, mas em geral ela representa uma área.$(br2)Por exemplo, no modo Linha Horizontal, alcance 3 são 3 blocos no total, 1 de cada lado do bloco que você olha. Números pares são arredondados."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Alcance de 3",
+      "images": [
+        "buildinggadgets2:textures/book/images/horzrow4.png"
+      ],
+      "border": true,
+      "text": "Um alcance de 3"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Nas paredes, um alcance de 3 constrói uma parede de 3x3. Números pares mudam um pouco a altura dela. $(br2)Experimente com a prévia até chegar ao resultado que você quer!"
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Alcance de 3",
+      "images": [
+        "buildinggadgets2:textures/book/images/vertwall1.png"
+      ],
+      "border": true,
+      "text": "Um alcance de 3"
+    }
+  ]
+}

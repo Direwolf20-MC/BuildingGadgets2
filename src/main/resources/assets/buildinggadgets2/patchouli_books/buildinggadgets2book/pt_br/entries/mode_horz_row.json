@@ -1,0 +1,24 @@
+{
+  "name": "Linha Horizontal",
+  "sortnum": 1,
+  "category": "buildinggadgets2:modes",
+  "icon": "buildinggadgets2:textures/book/mode/horizontal_row.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Linha Horizontal constrói blocos se afastando do jogador, na direção em que ele olha. É útil para fazer pontes! $(br2)Ative 'Colocar por Cima' para ver como a colocação muda. $(br2)Também existe no gadget de troca, para trocar blocos à esquerda e à direita da direção em que o jogador olha."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Linha Horizontal",
+      "images": [
+        "buildinggadgets2:textures/book/images/horzrow1.png",
+        "buildinggadgets2:textures/book/images/horzrow3.png",
+        "buildinggadgets2:textures/book/images/horzrow2.png",
+        "buildinggadgets2:textures/book/images/horzrow4.png"
+      ],
+      "border": true,
+      "text": "Troque as imagens acima para ver as diferentes opções"
+    }
+  ]
+}

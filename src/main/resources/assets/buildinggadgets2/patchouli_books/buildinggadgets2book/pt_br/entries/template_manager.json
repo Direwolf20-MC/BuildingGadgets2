@@ -1,0 +1,60 @@
+{
+  "name": "Gerenciador de Modelos",
+  "sortnum": 1,
+  "category": "buildinggadgets2:templates",
+  "icon": "buildinggadgets2:template_manager",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "O gerenciador de modelos permite salvar suas estruturas favoritas do $(l:buildinggadgets2:copypaste)Gadget de Copiar e Colar$(/l)! $(br2)Com este bloco, você salva as estruturas em itens do seu mundo ou até as compartilha fora dele!$(br2)Para começar, ponha um gadget de copiar e colar no espaço de cima e um papel no de baixo."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Gerenciador de Modelos",
+      "images": [
+        "buildinggadgets2:textures/book/images/templatemanager1.png"
+      ],
+      "border": true,
+      "text": "Passo 1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Clique em 'Salvar' para transformar o papel em um modelo. Uma imagem da estrutura aparece na tela.$(br2)Você pode mover e girar a imagem com os botões do mouse ou dar zoom com a roda. $(br2)Para copiar a estrutura do modelo de volta para o gadget, clique em 'Carregar'."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Vincular Inventário",
+      "images": [
+        "buildinggadgets2:textures/book/images/templatemanager2.png"
+      ],
+      "border": true,
+      "text": "A imagem chique é chique"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Clique no botão 'Renderizar' para mudar para os materiais. Ele mostra os materiais necessários para a estrutura, como faz a Lista de Materiais.$(br2)Clique no botão 'Materiais' para voltar à imagem."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Lista de Materiais",
+      "images": [
+        "buildinggadgets2:textures/book/images/templatemanager3.png"
+      ],
+      "border": true,
+      "text": "Quantos itens"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Os modelos podem ter nome, que aparece no item.$(br2)Clicar em 'Copiar' gera um texto JSON na área de transferência do computador. Você pode enviá-lo a amigos fora do Minecraft. Se eles copiarem esse texto e clicarem em 'Colar' nesta tela, a estrutura será replicada!$(br2)Confira se há papel no espaço de baixo ao clicar em 'Colar'."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Nomeando",
+      "images": [
+        "buildinggadgets2:textures/book/images/templatemanager4.png"
+      ],
+      "border": true,
+      "text": "É mesmo uma bela casa."
+    }
+  ]
+}
