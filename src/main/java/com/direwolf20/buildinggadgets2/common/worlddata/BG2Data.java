@@ -12,6 +12,7 @@ import net.minecraft.nbt.ListTag;
 import net.minecraft.nbt.Tag;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.saveddata.SavedData;
 import net.minecraft.world.phys.AABB;
@@ -124,9 +125,41 @@ public class BG2Data extends SavedData {
         return tagList;
     }
 
+    /**
+     * The packed format needs exactly one entry for EVERY position of the bounding box. A cut skips protected blocks
+     * (claims, or mods cancelling the BreakEvent), so those positions are missing from the list.
+     * Fill them with VOID_AIR, which is already skipped when pasting. Complete lists are returned unchanged.
+     */
+    private static ArrayList<StatePos> fillGaps(ArrayList<StatePos> list) {
+        BlockPos first = list.get(0).pos;
+        int minX = first.getX(), minY = first.getY(), minZ = first.getZ();
+        int maxX = minX, maxY = minY, maxZ = minZ;
+        Map<BlockPos, StatePos> byPos = new HashMap<>();
+        for (StatePos statePos : list) {
+            BlockPos pos = statePos.pos;
+            byPos.put(pos, statePos);
+            minX = Math.min(minX, pos.getX());
+            minY = Math.min(minY, pos.getY());
+            minZ = Math.min(minZ, pos.getZ());
+            maxX = Math.max(maxX, pos.getX());
+            maxY = Math.max(maxY, pos.getY());
+            maxZ = Math.max(maxZ, pos.getZ());
+        }
+        int volume = (maxX - minX + 1) * (maxY - minY + 1) * (maxZ - minZ + 1);
+        if (volume == list.size() && volume == byPos.size()) return list;
+
+        ArrayList<StatePos> filled = new ArrayList<>(volume);
+        for (BlockPos pos : BlockPos.betweenClosed(minX, minY, minZ, maxX, maxY, maxZ)) {
+            StatePos statePos = byPos.get(pos);
+            filled.add(statePos != null ? statePos : new StatePos(Blocks.VOID_AIR.defaultBlockState(), pos.immutable()));
+        }
+        return filled;
+    }
+
     public static CompoundTag statePosListToNBTMapArray(ArrayList<StatePos> list) {
         CompoundTag tag = new CompoundTag();
         if (list == null || list.isEmpty()) return tag;
+        list = fillGaps(list);
         ArrayList<BlockState> blockStateMap = StatePos.getBlockStateMap(list);
         ListTag blockStateMapList = StatePos.getBlockStateNBT(blockStateMap);
         int[] blocklist = new int[list.size()];
