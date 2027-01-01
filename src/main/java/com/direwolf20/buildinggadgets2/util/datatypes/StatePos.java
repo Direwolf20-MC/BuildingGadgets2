@@ -16,10 +16,8 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.level.Level;
 
 import java.util.ArrayList;
-import java.util.HashMap;
 import java.util.Map;
 import java.util.Objects;
-import java.util.stream.Collectors;
 
 public class StatePos {
     public BlockState state;
@@ -77,31 +75,18 @@ public class StatePos {
         if (list == null || list.isEmpty()) {
             return rotatedList;
         }
-        boolean tags = !(tagListMutable == null || tagListMutable.isEmpty()); //If not empty or null, it has tags!
-
-        Map<BlockPos, CompoundTag> tagMap = new HashMap<>();
-        if (tags)
-            tagMap = tagListMutable.stream().collect(Collectors.toMap(e -> e.pos, e -> e.tag));
 
         for (StatePos statePos : list) {
-            BlockPos oldPos = statePos.pos;
-            BlockState oldState = statePos.state;
-            BlockState newState = oldState.rotate(Rotation.CLOCKWISE_90);
-            BlockPos newPos = new BlockPos(-oldPos.getZ(), oldPos.getY(), oldPos.getX());
-
-            if (tags && tagMap.get(statePos.pos) != null) {
-                CompoundTag tempTag = tagMap.get(statePos.pos);
-                tagMap.remove(statePos.pos);
-                tagMap.put(newPos, tempTag);
-            }
-
+            BlockState newState = statePos.state.rotate(Rotation.CLOCKWISE_90);
+            BlockPos newPos = statePos.pos.rotate(Rotation.CLOCKWISE_90);
             rotatedList.add(new StatePos(newState, newPos));
         }
 
-        if (tags) {
-            tagListMutable.clear();
-            for (Map.Entry<BlockPos, CompoundTag> entry : tagMap.entrySet())
-                tagListMutable.add(new TagPos(entry.getValue(), entry.getKey()));
+        if (tagListMutable != null && !tagListMutable.isEmpty()) {
+            for (int i = 0; i < tagListMutable.size(); i++) {
+                TagPos tagPos = tagListMutable.get(i);
+                tagListMutable.set(i, new TagPos(tagPos.tag, tagPos.pos.rotate(Rotation.CLOCKWISE_90)));
+            }
         }
 
         return rotatedList;
